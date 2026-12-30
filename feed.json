@@ -7,12 +7,31 @@
 	"items": [
 		
 			{
+				"id": "http://bsebesta.micro.blog/2026/12/28/finished-reading-the-fires-of.html",
+				
+				"content_html": "<img src=\"https://cdn.micro.blog/books/9781250462657/cover.jpg\" align=\"left\" class=\"microblog_book\" style=\"max-width: 60px; margin-right: 20px; margin-top: 0px; padding-top: 0px;\">\n<p>Finished reading: <a href=\"https://micro.blog/books/9781250462657\">The Fires of December</a> by Brandon Sanderson 📚</p>\n",
+				"content_text": "<img src=\"https://cdn.micro.blog/books/9781250462657/cover.jpg\" align=\"left\" class=\"microblog_book\" style=\"max-width: 60px; margin-right: 20px; margin-top: 0px; padding-top: 0px;\">\n\nFinished reading: [The Fires of December](https://micro.blog/books/9781250462657) by Brandon Sanderson 📚\n",
+				"date_published": "2026-12-28T16:22:15-07:00",
+				"url": "https://micro.bryansebesta.net/2026/12/28/finished-reading-the-fires-of.html",
+				"tags": ["Books"]
+			},
+			{
+				"id": "http://bsebesta.micro.blog/2026/12/28/watched-stagecoach.html",
+				
+				"content_html": "<p>Watched: <a href=\"https://www.themoviedb.org/movie/995\">Stagecoach</a> 🍿.</p>\n",
+				"content_text": "Watched: [Stagecoach](https://www.themoviedb.org/movie/995) 🍿.\n",
+				"date_published": "2026-12-28T16:21:39-07:00",
+				"url": "https://micro.bryansebesta.net/2026/12/28/watched-stagecoach.html",
+				"tags": ["Movies \u0026 TV"]
+			},
+			{
 				"id": "http://bsebesta.micro.blog/2024/08/09/currently-reading-the.html",
 				
 				"content_html": "<img src=\"https://cdn.micro.blog/books/9781101657546/cover.jpg\" align=\"left\" class=\"microblog_book\" style=\"max-width: 60px; margin-right: 20px; margin-top: 0px; padding-top: 0px;\">\n<p>Currently reading: <a href=\"https://micro.blog/books/9781101657546\">The Once and Future King</a> by T. H. White 📚 I am only four chapters into this book I know NOTHING about, and it’s funny and wonderfully written. I cannot wait to see where this goes.</p>\n",
 				"content_text": "<img src=\"https://cdn.micro.blog/books/9781101657546/cover.jpg\" align=\"left\" class=\"microblog_book\" style=\"max-width: 60px; margin-right: 20px; margin-top: 0px; padding-top: 0px;\">\n\nCurrently reading: [The Once and Future King](https://micro.blog/books/9781101657546) by T. H. White 📚 I am only four chapters into this book I know NOTHING about, and it’s funny and wonderfully written. I cannot wait to see where this goes.\n",
 				"date_published": "2024-08-09T21:57:43-07:00",
-				"url": "https://micro.bryansebesta.net/2024/08/09/currently-reading-the.html"
+				"url": "https://micro.bryansebesta.net/2024/08/09/currently-reading-the.html",
+				"tags": ["Books"]
 			},
 			{
 				"id": "http://bsebesta.micro.blog/2024/08/09/141306.html",
@@ -28,7 +47,8 @@
 				"content_html": "<p>I am drooling over Good Made Better&rsquo;s <a href=\"https://goodmadebetter.com/collections/bookwarden/bookwarden+slipcase\">book warden</a> and <a href=\"https://goodmadebetter.com/collections/book-weights\">book weights</a>. 📚 I didn&rsquo;t know book weights were a <em>thing</em>, and the book warden is a brilliant solution to a problem I&rsquo;ve always had (read: toting around too many books wherever I go).</p>\n",
 				"content_text": "I am drooling over Good Made Better's [book warden](https://goodmadebetter.com/collections/bookwarden/bookwarden+slipcase) and [book weights](https://goodmadebetter.com/collections/book-weights). 📚 I didn't know book weights were a *thing*, and the book warden is a brilliant solution to a problem I've always had (read: toting around too many books wherever I go). \n",
 				"date_published": "2024-08-09T10:14:03-07:00",
-				"url": "https://micro.bryansebesta.net/2024/08/09/i-am-drooling.html"
+				"url": "https://micro.bryansebesta.net/2024/08/09/i-am-drooling.html",
+				"tags": ["Books"]
 			},
 			{
 				"id": "http://bsebesta.micro.blog/2024/08/09/alvaro-montoros-days.html",
@@ -52,7 +72,8 @@
 				"content_html": "<p>So I read parts of Cixin Liu&rsquo;s sci-fi anthology <em>Wandering Earth</em>. 📚 Fantastic, but I noticed some funny things:</p>\n<ul>\n<li>He hates Australia</li>\n<li>The sun is the enemy</li>\n<li>He thinks religion would disappear overnight by <input checked=\"\" disabled=\"\" type=\"checkbox\"> happening (doubtful)</li>\n<li>World government is GOOD and WORKS (also doubtful)</li>\n</ul>\n<p>Still, 10/10.</p>\n",
 				"content_text": "So I read parts of Cixin Liu's sci-fi anthology *Wandering Earth*. 📚 Fantastic, but I noticed some funny things:\n\n* He hates Australia\n* The sun is the enemy\n* He thinks religion would disappear overnight by [X] happening (doubtful)\n* World government is GOOD and WORKS (also doubtful)\n\nStill, 10/10.\n",
 				"date_published": "2024-07-11T06:49:43-07:00",
-				"url": "https://micro.bryansebesta.net/2024/07/11/so-i-read.html"
+				"url": "https://micro.bryansebesta.net/2024/07/11/so-i-read.html",
+				"tags": ["Books"]
 			},
 			{
 				"id": "http://bsebesta.micro.blog/2024/07/11/my-wife-has.html",
@@ -60,7 +81,8 @@
 				"content_html": "<p>My wife has <em>no interest</em> in Godzilla movies, but she walked in while I was watching <em>Godzilla: Minus One</em> and actually stuck around. 🎥 I loved the movie, and was so happy about [redacted] surviving to the end.</p>\n",
 				"content_text": "My wife has *no interest* in Godzilla movies, but she walked in while I was watching *Godzilla: Minus One* and actually stuck around. 🎥 I loved the movie, and was so happy about [redacted] surviving to the end.\n",
 				"date_published": "2024-07-11T06:44:41-07:00",
-				"url": "https://micro.bryansebesta.net/2024/07/11/my-wife-has.html"
+				"url": "https://micro.bryansebesta.net/2024/07/11/my-wife-has.html",
+				"tags": ["Movies \u0026 TV"]
 			},
 			{
 				"id": "http://bsebesta.micro.blog/2024/07/11/okay-i-just.html",
@@ -68,7 +90,8 @@
 				"content_html": "<p>Okay, I just watched <em>Jaws</em> for the first time 🎥 and HOLY COW it holds up! The mayor! Quint&rsquo;s speech! Richard Dreyfuss! And the dialogue—I loved how natural it felt, capturing fun banter and awkward moments. What a fun movie. And to think it was Spielberg&rsquo;s first big break! (What a talent.)</p>\n",
 				"content_text": "Okay, I just watched *Jaws* for the first time 🎥 and HOLY COW it holds up! The mayor! Quint's speech! Richard Dreyfuss! And the dialogue—I loved how natural it felt, capturing fun banter and awkward moments. What a fun movie. And to think it was Spielberg's first big break! (What a talent.)\n",
 				"date_published": "2024-07-11T06:41:01-07:00",
-				"url": "https://micro.bryansebesta.net/2024/07/11/okay-i-just.html"
+				"url": "https://micro.bryansebesta.net/2024/07/11/okay-i-just.html",
+				"tags": ["Movies \u0026 TV"]
 			},
 			{
 				"id": "http://bsebesta.micro.blog/2024/07/11/i-recently-watched.html",
@@ -76,7 +99,8 @@
 				"content_html": "<p>I recently watched <em>Mary and the Witch&rsquo;s Flower</em> from Studio Ponoc. 🎥 Charming movie. Two questions:</p>\n<ol>\n<li>How did Mary and her grandmother both give up magic so easily? Proximity to hubris?</li>\n<li>Fascinating how science and magic are so closely linked in the movie. C.S. Lewis (I believe) thought the same</li>\n</ol>\n",
 				"content_text": "I recently watched *Mary and the Witch's Flower* from Studio Ponoc. 🎥 Charming movie. Two questions:\n1. How did Mary and her grandmother both give up magic so easily? Proximity to hubris?\n2. Fascinating how science and magic are so closely linked in the movie. C.S. Lewis (I believe) thought the same\n",
 				"date_published": "2024-07-11T06:36:48-07:00",
-				"url": "https://micro.bryansebesta.net/2024/07/11/i-recently-watched.html"
+				"url": "https://micro.bryansebesta.net/2024/07/11/i-recently-watched.html",
+				"tags": ["Movies \u0026 TV"]
 			},
 			{
 				"id": "http://bsebesta.micro.blog/2024/06/17/janet-vertesi-the.html",
@@ -108,7 +132,8 @@
 				"content_html": "<img src=\"https://cdn.micro.blog/books/9781938570414/cover.jpg\" align=\"left\" class=\"microblog_book\" style=\"max-width: 60px; margin-right: 20px; margin-top: 0px; padding-top: 0px;\">\n<p>A welcome surprise—<a href=\"https://micro.blog/books/9781938570414\">a new Brandon Sanderson novel</a> just dropped this morning. 📚 There goes my next few days!</p>\n",
 				"content_text": "<img src=\"https://cdn.micro.blog/books/9781938570414/cover.jpg\" align=\"left\" class=\"microblog_book\" style=\"max-width: 60px; margin-right: 20px; margin-top: 0px; padding-top: 0px;\">\n\nA welcome surprise—[a new Brandon Sanderson novel](https://micro.blog/books/9781938570414) just dropped this morning. 📚 There goes my next few days!\n",
 				"date_published": "2023-10-10T07:43:07-07:00",
-				"url": "https://micro.bryansebesta.net/2023/10/10/a-welcome-surprisea.html"
+				"url": "https://micro.bryansebesta.net/2023/10/10/a-welcome-surprisea.html",
+				"tags": ["Books"]
 			},
 			{
 				"id": "http://bsebesta.micro.blog/2023/10/06/my-current-book.html",
@@ -116,7 +141,8 @@
 				"content_html": "<p>📚 My current book stack. I know I need to pick up fiction soon, but I&rsquo;m happy with my reading for now!</p>\n<img src=\"https://bsebesta.micro.blog/uploads/2023/bookstack.jpg\" width=\"600\" height=\"450\" alt=\"\">\n",
 				"content_text": "📚 My current book stack. I know I need to pick up fiction soon, but I'm happy with my reading for now!\n\n<img src=\"https://bsebesta.micro.blog/uploads/2023/bookstack.jpg\" width=\"600\" height=\"450\" alt=\"\">\n",
 				"date_published": "2023-10-06T08:20:09-07:00",
-				"url": "https://micro.bryansebesta.net/2023/10/06/my-current-book.html"
+				"url": "https://micro.bryansebesta.net/2023/10/06/my-current-book.html",
+				"tags": ["Books"]
 			},
 			{
 				"id": "http://bsebesta.micro.blog/2023/10/06/this-gloriously-chaotic.html",
@@ -132,7 +158,8 @@
 				"content_html": "<p>Well, Loki was fun. 📺 By far Marvel’s most visually distinctive show, and the only one that has me replay the <strong>end credits</strong> for the set design. Excited to see what’s to come.</p>\n",
 				"content_text": "Well, Loki was fun. 📺 By far Marvel’s most visually distinctive show, and the only one that has me replay the __end credits__ for the set design. Excited to see what’s to come.\n",
 				"date_published": "2023-10-05T21:59:46-07:00",
-				"url": "https://micro.bryansebesta.net/2023/10/05/well-loki-was.html"
+				"url": "https://micro.bryansebesta.net/2023/10/05/well-loki-was.html",
+				"tags": ["Movies \u0026 TV"]
 			},
 			{
 				"id": "http://bsebesta.micro.blog/2023/10/04/204452.html",
@@ -164,7 +191,8 @@
 				"content_html": "<p>🍿Just watched <a href=\"https://boxd.it/4WpktV\">The Wonderful Story of Henry Sugar</a>. Just 40 minutes of delight and whimsy, boxed up in a Wes Anderson-style package of color and magnificent stage direction. Highly recommend!</p>\n",
 				"content_text": "🍿Just watched [The Wonderful Story of Henry Sugar](https://boxd.it/4WpktV). Just 40 minutes of delight and whimsy, boxed up in a Wes Anderson-style package of color and magnificent stage direction. Highly recommend!\n",
 				"date_published": "2023-10-03T21:48:41-07:00",
-				"url": "https://micro.bryansebesta.net/2023/10/03/just-watched-the.html"
+				"url": "https://micro.bryansebesta.net/2023/10/03/just-watched-the.html",
+				"tags": ["Movies \u0026 TV"]
 			},
 			{
 				"id": "http://bsebesta.micro.blog/2023/09/22/i-had-no.html",
